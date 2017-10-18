@@ -42,9 +42,9 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 
 ## Přerozdělení bodů
 
-| Získané body  | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek |
-| ------------- | -------- | ---------- | ------------- | ------------- |
-| První iterace |    -     |      -     |       -       |       -       | 
-| Druhá iterace |    -     |      -     |       -       |       -       |
-| Třetí iterace |    -     |      -     |       -       |       -       |
-| Celkem        |    -     |      -     |       -       |       -       |
+| Získané body  | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek | Marek Kodr |
+| ------------- | -------- | ---------- | ------------- | ------------- | ---------- |
+| První iterace |    -     |      -     |       -       |       -       |      -     |
+| Druhá iterace |    -     |      -     |       -       |       -       |      -     |      
+| Třetí iterace |    -     |      -     |       -       |       -       |      -     |  
+| Celkem        |    -     |      -     |       -       |       -       |      -     |
