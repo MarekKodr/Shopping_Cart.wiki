@@ -39,6 +39,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 - Lukáš Renc
 - Jana Maříková
 - Ivan Štěpánek
+- Marek Kodr
 
 ## Přerozdělení bodů
 
