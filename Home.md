@@ -1,0 +1,50 @@
+
+***
+# Shopping Cart
+
+## Cíl projektu
+- Cílem projektu je vytvořit webovou aplikaci Nákupní košík. Uživatelé se mohou přihlašovat přes google account nebo se zaregistrovat přes svůj email. Každý uživatel bude moct přidávat nákupní listy a do nich ukládat konkrétní zboží k nákupu. Uživatel si bude moct zboží zarezervovat / označit za koupené.
+Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(okruhy lidí) se kterými bude sdílet nákupní listy (např. s rodinou). Také bude mít možnost, si nechat vypsat všechny jednotlivé položky ze všech listů, které si zarezervoval aby při nákupu na nic nezapomněl.
+
+## Iterace
+### 1 iterace
+**Webová aplikace**
+-	Návrh uživatelského rozhraní
+-	Přihlašování uživatelů - Google / Email & Password
+-	Ukládání uživatelů do database
+-	Vytváření listů
+-	Přidávání zboží do listů
+-	Možnost rezervovat / označit zboží za koupené
+-	Vytváření skupin
+-	Vytváření přátel
+
+### 2 iterace
+**Dokončení webové aplikace**
+
+### 3 iterace
+**Mobilní aplikace**
+
+## Nástroje
+**Web**
+- Angular 2
+
+**Mobilní aplikace**
+- Java
+
+**Databáze**
+- Firebase
+
+## Členové
+- Jan Fara
+- Lukáš Renc
+- Jana Maříková
+- Ivan Štěpánek
+
+## Přerozdělení bodů
+
+| Získané body  | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek |
+| ------------- | -------- | ---------- | ------------- | ------------- |
+| První iterace |    -     |      -     |       -       |       -       | 
+| Druhá iterace |    -     |      -     |       -       |       -       |
+| Třetí iterace |    -     |      -     |       -       |       -       |
+| Celkem        |    -     |      -     |       -       |       -       |
