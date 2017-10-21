@@ -20,6 +20,13 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 
 ### 2 iterace
 **Dokončení webové aplikace**
+-	Design
+-	Přidávání listů pod skupinou
+-	Vyhledávání přítel
+-	Mazání skupin
+-	Přidávání komentářů k listům a skupinám
+-	Výpis všeho zboží, které si uživatel rezervoval
+-	Nastavení práv u administrátora (zakladatele listu ve skupině)
 
 ### 3 iterace
 **Mobilní aplikace**
