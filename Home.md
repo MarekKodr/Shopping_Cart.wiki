@@ -54,7 +54,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 
 | Získané body  | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek | Marek Kodr |
 | ------------- | -------- | ---------- | ------------- | ------------- | ---------- |
-| První iterace |    -     |      -     |       -       |       -       |      -     |
+| První iterace |    +1     |      -1     |       +1       |       -1       |      0     |
 | Druhá iterace |    -     |      -     |       -       |       -       |      -     |      
 | Třetí iterace |    -     |      -     |       -       |       -       |      -     |  
-| Celkem        |    -     |      -     |       -       |       -       |      -     |
+| Celkem        |    13     |      11     |       13       |       11       |      12     |
