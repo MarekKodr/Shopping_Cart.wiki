@@ -27,8 +27,8 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 -	Přidávání komentářů k listům a skupinám
 -	Výpis všeho zboží, které si uživatel rezervoval
 -	Nastavení práv u administrátora (zakladatele listu ve skupině)
--       Testy
--       Našeptávání zboží
+-       testy
+-       našeptávání zboží
 
 ### 3 iterace
 **Mobilní aplikace**
