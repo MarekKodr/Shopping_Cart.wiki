@@ -50,6 +50,15 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 - Ivan Štěpánek
 - Marek Kodr
 
+## Odpracovaný čas
+
+| Odpracovaný čas  | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek | Marek Kodr |
+| ------------- | -------- | ---------- | ------------- | ------------- | ---------- |
+| První iterace |    12H     |     5H      |       15H       |      6H        |      9H     |
+| Druhá iterace |    -     |      -     |       -       |       -       |      -     |      
+| Třetí iterace |    -     |      -     |       -       |       -       |      -     |  
+| Celkem        |    12H     |      5H     |       15H       |       6H       |      9H     |
+
 ## Přerozdělení bodů
 
 | Získané body  | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek | Marek Kodr |
