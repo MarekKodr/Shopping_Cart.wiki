@@ -55,7 +55,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 | Odpracovaný čas  | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek | Marek Kodr |
 | ------------- | -------- | ---------- | ------------- | ------------- | ---------- |
 | První iterace |    12H     |     5H      |       15H       |      6H        |      9H     |
-| Druhá iterace |    -     |      -     |       -       |       -       |      -     |      
+| Druhá iterace (aktuálně) |    5H     |      1H     |       -       |       5H       |      3H    |      
 | Třetí iterace |    -     |      -     |       -       |       -       |      -     |  
 | Celkem        |    12H     |      5H     |       15H       |       6H       |      9H     |
 
