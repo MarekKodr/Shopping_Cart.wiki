@@ -32,6 +32,14 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 
 ### 3 iterace
 **Mobilní aplikace**
+-	Návrh uživatelského rozhraní
+-	Přihlašování uživatelů - Google / Email & Password
+-	Ukládání uživatelů do database
+-	Vytváření listů
+-	Přidávání zboží do listů
+-	Možnost rezervovat / označit zboží za koupené
+-	Vytváření skupin
+-	Vytváření přátel
 
 ## Nástroje
 **Web**
