@@ -41,6 +41,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 -	Vytváření skupin
 -	Vytváření přátel
 -	API
+-	Hosting pro Web
 
 ## Nástroje
 **Web**
