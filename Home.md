@@ -40,6 +40,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 -	Možnost rezervovat / označit zboží za koupené
 -	Vytváření skupin
 -	Vytváření přátel
+-	API
 
 ## Nástroje
 **Web**
