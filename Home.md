@@ -45,7 +45,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 **Webová aplikace**
 -	Hosting pro Web
 -       Testování CLI
--       Smazat 'firebase.config', popsat připojení v 'README.md' + odkaz na firebase
+-       Smazat firebase.config, popsat připojení v README.md + odkaz na firebase
 
 ## Nástroje
 **Web**
