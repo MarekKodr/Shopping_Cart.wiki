@@ -47,6 +47,9 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 -	Testování CLI
 -	Smazat firebase.config, popsat připojení v README.md + odkaz na firebase
 
+**Jiné**
+-       Smazat vše na project.fit.cvut.cz a nechat jen odkaz na GIT
+
 ## Nástroje
 **Web**
 - Angular 2
