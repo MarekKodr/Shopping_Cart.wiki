@@ -66,18 +66,18 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 
 ## Odpracovaný čas
 
-| Odpracovaný čas  | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek | Marek Kodr |
-| ---------------- | -------- | ---------- | ------------- | ------------- | ---------- |
-| První iterace |    12H   |     5H      |       15H       |      6H        |      9H     |
-| Druhá iterace |    21H   |     10H     |       18H       |       17H       |      11H    |      
+| Iterace       | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek | Marek Kodr |
+| ------------- | -------- | ---------- | ------------- | ------------- | ---------- |
+| První iterace |    12H   |     5H     |       15H     |      6H       |      9H    |
+| Druhá iterace |    21H   |     10H    |       18H     |       17H     |      11H   |      
 | Třetí iterace |    -     |      -     |       -       |       -       |      -     |  
-| Celkem        |    33H     |      15H     |       33H       |       23H       |      20H     |
+| Celkem        |    33H   |      15H   |       33H     |       23H     |      20H   |
 
 ## Přerozdělení bodů
 
-| Získané body  | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek | Marek Kodr |
-| ------------- | -------- | ---------- | ------------- | ------------- | ---------- |
-| První iterace |    +1     |      -1     |       +1       |       -1       |      0     |
-| Druhá iterace |    -     |      -     |       -       |       -       |      -     |      
-| Třetí iterace |    -     |      -     |       -       |       -       |      -     |  
-| Celkem        |    13     |      11     |       13       |       11       |      12     |
+|               | Získané body | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek | Marek Kodr |
+| ------------- | ------------ |--------- | ---------- | ------------- | ------------- | ---------- |
+| První iterace |      12      |   +1     |      -1    |       +1      |       -1      |      0     |
+| Druhá iterace |      15      |   +1     |      -1    |       +2      |       -1      |      -1    |      
+| Třetí iterace |      -       |   -      |      -     |       -       |       -       |      -     |  
+| Celkem        |      27      |   29     |      25    |       30      |       25      |      26    |
