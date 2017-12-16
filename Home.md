@@ -57,6 +57,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 
 **Mobilní aplikace**
 - Odkaz na git https://gitlab.fit.cvut.cz/kodrmare/SI2
+- Odkaz na aplikaci https://drive.google.com/file/d/1oMRBxV3ynwaJDHFaIKy0t5nUwIMKO5cy/view
 - Java
 
 **Databáze**
