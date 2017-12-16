@@ -41,6 +41,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 -	Vytváření skupin
 -	Vytváření přátel
 -	API
+-	Nahrát aplikaci na git
 
 **Webová aplikace**
 -	Hosting pro Web
