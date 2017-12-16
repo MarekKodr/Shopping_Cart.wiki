@@ -55,6 +55,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 - Angular 2
 
 **Mobilní aplikace**
+- Odkaz na git https://gitlab.fit.cvut.cz/kodrmare/SI2
 - Java
 
 **Databáze**
