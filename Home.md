@@ -53,6 +53,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 
 ## Nástroje
 **Web**
+- Odkaz na aplikaci http://shop.mnhtrieu.eu/
 - Angular 2
 
 **Mobilní aplikace**
