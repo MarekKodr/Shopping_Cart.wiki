@@ -6,6 +6,15 @@
 - Cílem projektu je vytvořit webovou aplikaci Nákupní košík. Uživatelé se mohou přihlašovat přes google account nebo se zaregistrovat přes svůj email. Každý uživatel bude moct přidávat nákupní listy a do nich ukládat konkrétní zboží k nákupu. Uživatel si bude moct zboží zarezervovat / označit za koupené.
 Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(okruhy lidí) se kterými bude sdílet nákupní listy (např. s rodinou). Také bude mít možnost, si nechat vypsat všechny jednotlivé položky ze všech listů, které si zarezervoval aby při nákupu na nic nezapomněl.
 
+## Odkazy
+**Web**
+- Odkaz na aplikaci http://shop.mnhtrieu.eu/
+
+**Mobilní aplikace**
+- Odkaz na git https://gitlab.fit.cvut.cz/kodrmare/SI2
+- Odkaz na aplikaci https://drive.google.com/file/d/1oMRBxV3ynwaJDHFaIKy0t5nUwIMKO5cy/view
+
+
 ## Iterace
 ### 1 iterace
 **Webová aplikace**
@@ -53,12 +62,9 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 
 ## Nástroje
 **Web**
-- Odkaz na aplikaci http://shop.mnhtrieu.eu/
 - Angular 2
 
 **Mobilní aplikace**
-- Odkaz na git https://gitlab.fit.cvut.cz/kodrmare/SI2
-- Odkaz na aplikaci https://drive.google.com/file/d/1oMRBxV3ynwaJDHFaIKy0t5nUwIMKO5cy/view
 - Java
 
 **Databáze**
