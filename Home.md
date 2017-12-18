@@ -9,6 +9,7 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 ## Odkazy
 **Web**
 - Odkaz na aplikaci http://shop.mnhtrieu.eu/
+- Testování CI https://gitlab.fit.cvut.cz/farajan2/Shopping_Cart/pipelines
 
 **Mobilní aplikace**
 - Odkaz na git https://gitlab.fit.cvut.cz/kodrmare/SI2
