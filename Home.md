@@ -82,10 +82,10 @@ Dále si může přidávat ostatní uživatele do přátel a vytvářet grupy(ok
 
 | Iterace       | Jan Fara | Lukáš Renc | Jana Maříková | Ivan Štěpánek | Marek Kodr |
 | ------------- | -------- | ---------- | ------------- | ------------- | ---------- |
-| První iterace |    12H   |     5H     |       15H     |      6H       |      9H    |
+| První iterace |    12H   |     5H     |       15H     |       6H      |      9H    |
 | Druhá iterace |    21H   |     10H    |       18H     |       17H     |      11H   |      
-| Třetí iterace |    -     |      -     |       -       |       -       |      -     |  
-| Celkem        |    33H   |      15H   |       33H     |       23H     |      20H   |
+| Třetí iterace |    10H   |     15H    |       9H      |       12H     |      20H   |  
+| Celkem        |    44H   |     30H    |       42H     |       35H     |      40H   |
 
 ## Přerozdělení bodů
 
